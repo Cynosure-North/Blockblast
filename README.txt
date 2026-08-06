@@ -1,0 +1,1 @@
+A minimalist implementation of block blast. Intended as a fidget toy.

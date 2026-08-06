@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="295.0788"
+   height="296.16272"
+   viewBox="0 0 295.0788 296.16272"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg" >
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-108.46061,-107.91862)">
+    <g
+       id="g2"
+       transform="matrix(0.8,0,0,0.8,47.660608,47.118628)">
+      <rect
+         style="font-variation-settings:'wght' 900;fill:#ff7300;fill-opacity:1;fill-rule:evenodd;stroke:#f76f00;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:markers stroke fill"
+         id="rect1"
+         width="150"
+         height="150"
+         x="91"
+         y="91"
+         ry="6.6094403"
+         rx="6.6094403" />
+      <rect
+         style="font-variation-settings:'wght' 900;fill:#ff7300;fill-opacity:1;fill-rule:evenodd;stroke:#f76f00;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:markers stroke fill"
+         id="rect1-3"
+         width="150"
+         height="150"
+         x="279.84848"
+         y="91"
+         ry="6.6094403"
+         rx="6.6094403" />
+      <rect
+         style="font-variation-settings:'wght' 900;fill:#ff7300;fill-opacity:1;fill-rule:evenodd;stroke:#f76f00;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:markers stroke fill"
+         id="rect2-7"
+         width="150"
+         height="150"
+         x="91"
+         y="281.20343"
+         ry="6.6094403"
+         rx="6.6094403" />
+      <rect
+         style="font-variation-settings:'wght' 900;fill:#ff7300;fill-opacity:1;fill-rule:evenodd;stroke:#f76f00;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:markers stroke fill"
+         id="rect1-0"
+         width="150"
+         height="150"
+         x="279.84848"
+         y="281.20343"
+         ry="6.6094403"
+         rx="6.6094403" />
+    </g>
+  </g>
+</svg>

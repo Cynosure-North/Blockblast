@@ -1,0 +1,90 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="295.08"
+    android:viewportHeight="296.16">
+  <group android:scaleX="0.39854133"
+      android:scaleY="0.4"
+      android:translateX="88.73921"
+      android:translateY="88.848">
+    <path
+        android:pathData="M17.29,12L126.71,12A5.29,5.29 0,0 1,132 17.29L132,126.71A5.29,5.29 0,0 1,126.71 132L17.29,132A5.29,5.29 0,0 1,12 126.71L12,17.29A5.29,5.29 0,0 1,17.29 12z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="24"
+        android:fillColor="#00000000"
+        android:strokeColor="#f76f00"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M17.29,12L126.71,12A5.29,5.29 0,0 1,132 17.29L132,126.71A5.29,5.29 0,0 1,126.71 132L17.29,132A5.29,5.29 0,0 1,12 126.71L12,17.29A5.29,5.29 0,0 1,17.29 12z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="24"
+        android:fillColor="#ff7300"
+        android:strokeColor="#00000000"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M168.37,12L277.79,12A5.29,5.29 135,0 1,283.08 17.29L283.08,126.71A5.29,5.29 135,0 1,277.79 132L168.37,132A5.29,5.29 0,0 1,163.08 126.71L163.08,17.29A5.29,5.29 0,0 1,168.37 12z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="24"
+        android:fillColor="#00000000"
+        android:strokeColor="#f76f00"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M168.37,12L277.79,12A5.29,5.29 135,0 1,283.08 17.29L283.08,126.71A5.29,5.29 135,0 1,277.79 132L168.37,132A5.29,5.29 0,0 1,163.08 126.71L163.08,17.29A5.29,5.29 0,0 1,168.37 12z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="24"
+        android:fillColor="#ff7300"
+        android:strokeColor="#00000000"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M17.29,164.16L126.71,164.16A5.29,5.29 0,0 1,132 169.45L132,278.88A5.29,5.29 45,0 1,126.71 284.16L17.29,284.16A5.29,5.29 45,0 1,12 278.88L12,169.45A5.29,5.29 0,0 1,17.29 164.16z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="24"
+        android:fillColor="#00000000"
+        android:strokeColor="#f76f00"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M17.29,164.16L126.71,164.16A5.29,5.29 0,0 1,132 169.45L132,278.88A5.29,5.29 45,0 1,126.71 284.16L17.29,284.16A5.29,5.29 45,0 1,12 278.88L12,169.45A5.29,5.29 0,0 1,17.29 164.16z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="24"
+        android:fillColor="#ff7300"
+        android:strokeColor="#00000000"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M168.37,164.16L277.79,164.16A5.29,5.29 135,0 1,283.08 169.45L283.08,278.88A5.29,5.29 0,0 1,277.79 284.16L168.37,284.16A5.29,5.29 45,0 1,163.08 278.88L163.08,169.45A5.29,5.29 0,0 1,168.37 164.16z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="24"
+        android:fillColor="#00000000"
+        android:strokeColor="#f76f00"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M168.37,164.16L277.79,164.16A5.29,5.29 135,0 1,283.08 169.45L283.08,278.88A5.29,5.29 0,0 1,277.79 284.16L168.37,284.16A5.29,5.29 45,0 1,163.08 278.88L163.08,169.45A5.29,5.29 0,0 1,168.37 164.16z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="24"
+        android:fillColor="#ff7300"
+        android:strokeColor="#00000000"
+        android:fillType="evenOdd"
+        android:strokeLineCap="round"/>
+  </group>
+</vector>
